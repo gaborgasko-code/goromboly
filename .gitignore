@@ -1,0 +1,9 @@
+# only the encrypted build may be added
+/*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/index.html
+!/v/
+/v/*
+!/v/*.bin
